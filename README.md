@@ -34,6 +34,8 @@ The real purpose of this lab, though, is to demonstrate **how differently IPv6 R
 
 ## 🗺️ Topology Diagram
 
+![Network topology](images/topology.png)
+
 ```
    RIP Process: "pakistan"                          RIP Process: "kpk"
 
@@ -230,6 +232,26 @@ Reply from B:B:B:B::2: bytes=32 time<1ms TTL=128   (4/4 received, 0% loss)
 - IPv6 RIP (RIPng)
 - IPv6 Neighbor Discovery (ND)
 - Cisco IOS CLI
+
+---
+
+## 📸 Screenshots
+
+**R1 IPv6 route**
+
+![R1 IPv6 route](images/01-r1-ipv6-route.png)
+
+**R1 IP protocols IPv6 route**
+
+![R1 IP protocols IPv6 route](images/02-r1-ip-protocols-ipv6-route.png)
+
+**Ping**
+
+![Ping](images/03-ping.png)
+
+**R1 IP protocols IPv6 route**
+
+![R1 IP protocols IPv6 route](images/04-r1-ip-protocols-ipv6-route.png)
 
 ---
 
